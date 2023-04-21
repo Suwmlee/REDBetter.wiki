@@ -16,10 +16,10 @@
     - 创建 `data`, `config`, `output`, `torrents` 文件夹
 
     __文件夹说明__
-    - data 下载存放文件夹
-    - config 存放配置文件
-    - output 转码后的转码文件
-    - torrents 转码后生成的种子文件文件夹
+    - data 存放需要转码的音乐(从网站下载)
+    - config 存放配置
+    - output 存放转码后输出的文件
+    - torrents 转码后生成的种子文件
 
 ### 配置与运行
 
