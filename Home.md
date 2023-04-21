@@ -1,5 +1,4 @@
-
-## 使用说明 v0.1
+## 使用说明
 
 ### 准备阶段
 
@@ -35,7 +34,9 @@
 2. 重命名 `config.example` 为 `config` 并放到 `config` 文件夹里，修改文件里的 cookies 、账号、密码
     - cookies 可以在浏览器内 F12 获得，__必须__
 
-3. 在文件夹下运行命令
+3. 进行转码
+
+    确保`data`路径下有需要转码的音乐，在shell内运行以下命令
     ```sh
     docker-compose run --rm musicbetter -U "http://redacted.ch/torrents.php?id=1000&torrentid=1000000"
     ```
