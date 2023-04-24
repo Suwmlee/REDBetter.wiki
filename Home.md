@@ -23,7 +23,7 @@
 ### 配置与运行
 
 1. 重命名 `docker-compose.override.example.yml` 为 `docker-compose.override.yml` 并更改内部配置
-    - 更改 user 权限，默认 `1026:101`，linux系统使用自己的 'user: uid:gid' 参数，如果不清楚可使用root用户即更改为 `0:0`，如果运行过程中出现`权限`或`无法访问`问题，一般就是此处。
+    - 更改 user 权限，默认 `1000:1000`，linux系统使用自己的 'user: uid:gid' 参数，如果不清楚可使用root用户即更改为 `0:0`，如果运行过程中出现`权限`或`无法访问`问题，一般就是此处。
         ```sh
         # 在shell内使用 id 命令查看
         id abc
